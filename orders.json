@@ -1,0 +1,84 @@
+[
+  {
+    "order_id": "ORD001",
+    "customer_name": "Ayesha Khan",
+    "order_date": "2025-07-29",
+    "total_amount": 120.5,
+    "products": [
+      {
+        "product_id": "P1001",
+        "product_name": "Wireless Mouse",
+        "quantity": 1,
+        "price": 25.0
+      },
+      {
+        "product_id": "P1002",
+        "product_name": "USB Keyboard",
+        "quantity": 1,
+        "price": 40.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD002",
+    "customer_name": "Hashim Razi",
+    "order_date": "2025-07-28",
+    "total_amount": 89.99,
+    "products": [
+      {
+        "product_id": "P1010",
+        "product_name": "Bluetooth Speaker",
+        "quantity": 1,
+        "price": 89.99
+      }
+    ]
+  },
+  {
+    "order_id": "ORD003",
+    "customer_name": "Nina Patel",
+    "order_date": "2025-07-27",
+    "total_amount": 250.75,
+    "products": [
+      {
+        "product_id": "P1020",
+        "product_name": "External Hard Drive",
+        "quantity": 1,
+        "price": 75.0
+      },
+      {
+        "product_id": "P1021",
+        "product_name": "Monitor Stand",
+        "quantity": 2,
+        "price": 87.87
+      }
+    ]
+  },
+  {
+    "order_id": "ORD004",
+    "customer_name": "Rahul Mehta",
+    "order_date": "2025-07-26",
+    "total_amount": 59.99,
+    "products": [
+      {
+        "product_id": "P1030",
+        "product_name": "Laptop Sleeve",
+        "quantity": 1,
+        "price": 59.99
+      }
+    ]
+  },
+  {
+    "order_id": "ORD005",
+    "customer_name": "Fatima Siddiqui",
+    "order_date": "2025-07-25",
+    "total_amount": 199.99,
+    "products": [
+      {
+        "product_id": "P1040",
+        "product_name": "Noise Cancelling Headphones",
+        "quantity": 1,
+        "price": 199.99
+      }
+    ]
+  }
+]

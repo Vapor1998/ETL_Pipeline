@@ -1,0 +1,84 @@
+[
+  {
+    "order_id": "ORD006",
+    "customer_name": "Zara Shaikh",
+    "order_date": "2025-07-24",
+    "total_amount": 149.49,
+    "products": [
+      {
+        "product_id": "P1050",
+        "product_name": "Gaming Mouse Pad",
+        "quantity": 1,
+        "price": 19.99
+      },
+      {
+        "product_id": "P1051",
+        "product_name": "Mechanical Keyboard",
+        "quantity": 1,
+        "price": 129.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD007",
+    "customer_name": "Arjun Verma",
+    "order_date": "2025-07-23",
+    "total_amount": 45.0,
+    "products": [
+      {
+        "product_id": "P1060",
+        "product_name": "Laptop Stand",
+        "quantity": 1,
+        "price": 45.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD008",
+    "customer_name": "Meera Joshi",
+    "order_date": "2025-07-22",
+    "total_amount": 300.0,
+    "products": [
+      {
+        "product_id": "P1070",
+        "product_name": "4K Monitor",
+        "quantity": 1,
+        "price": 300.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD009",
+    "customer_name": "Imran Ali",
+    "order_date": "2025-07-21",
+    "total_amount": 150.0,
+    "products": [
+      {
+        "product_id": "P1080",
+        "product_name": "Noise Cancelling Earbuds",
+        "quantity": 2,
+        "price": 75.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD010",
+    "customer_name": "Priya Menon",
+    "order_date": "2025-07-20",
+    "total_amount": 180.0,
+    "products": [
+      {
+        "product_id": "P1090",
+        "product_name": "Portable SSD",
+        "quantity": 1,
+        "price": 80.0
+      },
+      {
+        "product_id": "P1091",
+        "product_name": "USB-C Hub",
+        "quantity": 1,
+        "price": 100.0
+      }
+    ]
+  }
+]
